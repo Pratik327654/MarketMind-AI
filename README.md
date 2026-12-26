@@ -17,11 +17,17 @@ MarketMind helps analysts compare companies and inspect the evidence behind a fi
 
 ## Run the demo
 
-With Python 3 installed, run the following command at the repository root. Open [the local demo](http://127.0.0.1:8080/) and stop the server with Ctrl+C.
+[Open the live demo](https://pratik327654.github.io/MarketMind-AI/) in your browser. No installation is required.
+
+### Optional local setup
+
+To run your own copy, install Python 3 and run this command from the repository root.
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
+
+Keep the terminal open and enter `http://127.0.0.1:8080/` in your browser on the same computer. This address works only while the local server is running. Press Ctrl+C to stop it.
 
 The prebuilt site is in `docs/`. It uses relative asset paths so it works under a repository subdirectory. For GitHub Pages, use the branch containing this README and the `/docs` folder as the publishing source.
 
@@ -49,4 +55,8 @@ The production build passed TypeScript checks. A local Chromium walkthrough test
 
 ## Credits
 
-Product direction and workflow design by Pratik Nichal. Implementation and testing were AI-assisted. Font and dependency notices are included alongside this README.
+Product direction and workflow design by Pratik Nichal. ChatGPT implemented the frontend. Implementation and testing were AI-assisted. Font and dependency notices are included alongside this README.
+
+## Author
+
+**Pratik Nichal** · [GitHub](https://github.com/Pratik327654) · [LinkedIn](https://www.linkedin.com/in/pratik-nichal/)
