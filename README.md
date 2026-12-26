@@ -1,5 +1,7 @@
 # MarketMind AI
 
+[![Open MarketMind AI live demo](https://img.shields.io/badge/Live%20Demo-Open%20MarketMind%20AI-00776B?style=for-the-badge&logo=githubpages&logoColor=white)](https://pratik327654.github.io/MarketMind-AI/)
+
 **Pratik Nichal · AI engineering portfolio**
 
 MarketMind helps analysts compare companies and inspect the evidence behind a finding. This interactive portfolio demo includes four saved research examples, two industry comparisons and downloadable reports. It runs as a static website without a database, API keys or paid model calls.
