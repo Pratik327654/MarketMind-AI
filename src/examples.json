@@ -1,0 +1,59 @@
+[
+  {
+    "t": "Indian EV market \u00b7 Calendar year 2025",
+    "s": "Limited",
+    "time": "03:30",
+    "a": 0,
+    "b": 0,
+    "n": 2,
+    "title": "India\u2019s electric passenger vehicles",
+    "sub": "Calendar year 2025",
+    "rows": [
+      ["Tata Motors", 40, "69,955"],
+      ["JSW MG Motor India", 29, "51,376"],
+      ["Mahindra", 19, "33,512"]
+    ],
+    "note": "The 2025 retail table covers 154,843 units across these three brands. All three rows came from autonergy.co. The original run flagged decimal differences and accepted no findings. The table is a separate offline review.",
+    "refs": "R1S3L5T1\u2013T3 \u00b7 autonergy.co  /  R1S5L2 \u00b7 store.frost.com",
+    "review": "39.6% vs 40% for Tata and 29.1% vs 29% for JSW MG may reflect rounding. 19.0% and 19% are equal. Check retail and sales definitions."
+  },
+  {
+    "t": "EV market \u00b7 Competitive positioning",
+    "s": "Partial",
+    "time": "03:10",
+    "n": 1,
+    "title": "EV competitive positioning",
+    "sub": "Undated excerpt",
+    "note": "One finding passed. The saved excerpt reports 33,513 units for Mahindra. The period is missing, so this figure is excluded from the 2025 comparison.",
+    "refs": "R1S1L3 \u00b7 linkedin.com",
+    "review": "No accepted finding for Tata Motors or JSW MG Motor India. Independent confirmation pending."
+  },
+  {
+    "t": "Indian Quick Commerce - Competitive Analysis",
+    "s": "Draft",
+    "time": "02:57",
+    "b": 1,
+    "n": 1,
+    "title": "Indian quick commerce",
+    "sub": "Q1 FY25",
+    "rows": [
+      ["Blinkit", 46, "\u2014"],
+      ["Zepto", 29, "\u2014"],
+      ["Swiggy Instamart", 25, "\u2014"]
+    ],
+    "note": "Blinkit led Zepto by 17 percentage points in the dated excerpt. The chart uses one common source and period.",
+    "refs": "R1S3L3 \u00b7 matrixbcg.com",
+    "review": "An undated Instamart figure cannot establish a trend against the Q1 FY25 figure of 25%."
+  },
+  {
+    "t": "Quick commerce \u00b7 Growth and challenges",
+    "s": "Draft",
+    "time": "02:44",
+    "n": 1,
+    "title": "Quick commerce in India",
+    "sub": "Archived review",
+    "note": "The agent ran the analysis twice using one search. The second pass mentioned all three companies in two findings.",
+    "refs": "R1S3L3 \u00b7 matrixbcg.com  /  R1S2L1 \u00b7 indiratrade.com",
+    "review": "The first pass missed Instamart. This historical draft predates the separate-finding rule."
+  }
+]

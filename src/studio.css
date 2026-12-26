@@ -1,0 +1,214 @@
+.mmStats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(250px, 1.8fr);
+  background: var(--card);
+  border: 1px solid var(--stroke);
+  border-radius: 18px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+.mmStats > div {
+  display: flex;
+  gap: 12px;
+  padding: 18px;
+  align-items: center;
+  border-right: 1px solid var(--stroke);
+  min-width: 0;
+}
+.mmStats > div > svg {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  background: var(--tint);
+  color: var(--teal);
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+.mmStats b,
+.mmStats span,
+.mmStats small {
+  display: block;
+}
+.mmStats b {
+  font-size: 26px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.mmStats span {
+  font-weight: 650;
+  font-size: 13px;
+}
+.mmStats small,
+.mmChart small {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 450;
+}
+.mmStats > .mmMix {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  color: #f1fcf9;
+  background: linear-gradient(115deg, #103d43, #095f56);
+  border: 0;
+  gap: 9px;
+}
+.mmStrip,
+.mmKeys {
+  display: flex;
+  gap: 4px;
+}
+.mmStrip i {
+  height: 8px;
+  border-radius: 3px;
+  background: #f6b980;
+}
+.mmStrip [data-s="DRAFT"] {
+  background: #77ecd2;
+}
+.mmStrip [data-s="PARTIAL"] {
+  background: #c4c1ff;
+}
+.mmKeys {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.mmKeys button,
+.mmKeys span {
+  font-size: 11px;
+  color: white;
+  padding: 3px 6px;
+  background: #ffffff18;
+  gap: 1px;
+  border-radius: 6px;
+}
+.mmKeys button:hover {
+  background: #ffffff35;
+}
+.mmKeys svg {
+  width: 12px;
+  height: 12px;
+}
+.mmChart,
+.mmBrief {
+  padding: 18px;
+  margin: 18px 0;
+  border: 1px solid var(--stroke);
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+.mmChart strong,
+.mmBrief strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+.mmChart strong svg,
+.mmBrief strong svg {
+  color: var(--teal);
+}
+.mmChart select {
+  max-width: 100%;
+  min-width: 0;
+}
+.mmChart > .line {
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.mmChart > button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(90px, 1.1fr) 2fr minmax(55px, auto);
+  text-align: left;
+  font-weight: 550;
+  font-size: 14px;
+  padding: 9px;
+}
+.mmChart > button[aria-pressed="true"] {
+  background: var(--tint);
+}
+.mmTrack {
+  position: relative;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--stroke);
+  overflow: hidden;
+}
+.mmTrack i {
+  position: absolute;
+  height: 100%;
+  background: #7c91ba;
+  border-radius: 4px;
+}
+.mmChart button[aria-pressed="true"] i {
+  background: var(--teal);
+}
+.mmChart b {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.mmSource {
+  font-size: 13px;
+  margin: 12px 0 4px;
+  color: var(--muted);
+}
+.mmSource b {
+  color: var(--ink);
+}
+.mmBrief {
+  border-left: 4px solid var(--teal);
+  background: var(--tint);
+}
+.mmBrief p {
+  margin: 10px 0 2px;
+  font-weight: 650;
+}
+.mmBrief span {
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 1100px) {
+  .mmStats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mmStats > div {
+    border-bottom: 1px solid var(--stroke);
+  }
+}
+@media (max-width: 600px) {
+  .mmStats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .mmStats > div {
+    padding: 10px;
+    display: block;
+  }
+  .mmStats > div > svg {
+    display: none;
+  }
+  .mmStats span {
+    font-size: 12px;
+  }
+  .mmStats > .mmMix {
+    grid-column: 1/-1;
+    display: flex;
+  }
+  .mmChart,
+  .mmBrief {
+    padding: 10px;
+  }
+  .mmChart > button {
+    grid-template-columns: 1fr auto;
+    font-size: 13px;
+  }
+  .mmTrack {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .mmStats b {
+    font-size: 22px;
+  }
+}
