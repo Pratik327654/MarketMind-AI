@@ -55,7 +55,7 @@ The production build passed TypeScript checks. A local Chromium walkthrough test
 
 ## Credits
 
-Product direction and workflow design by Pratik Nichal. ChatGPT implemented the frontend. Implementation and testing were AI-assisted. Font and dependency notices are included alongside this README.
+Product direction and workflow design by Pratik Nichal. gpt6.3astra implemented the frontend. Font and dependency notices are included alongside this README.
 
 ## Author
 
