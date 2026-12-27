@@ -2,18 +2,34 @@
 
 [![Open MarketMind AI live demo](https://img.shields.io/badge/Live%20Demo-Open%20MarketMind%20AI-00776B?style=for-the-badge&logo=githubpages&logoColor=white)](https://pratik327654.github.io/MarketMind-AI/)
 
-**Pratik Nichal · AI engineering portfolio**
+**MarketMind AI helps analysts check whether company figures are comparable.** Select a company, trace a number to its source and see which claims still need review.
 
-MarketMind helps analysts compare companies and inspect the evidence behind a finding. This interactive portfolio demo includes four saved research examples, two industry comparisons and downloadable reports. It runs as a static website without a database, API keys or paid model calls.
+[90-second project walkthrough](PROJECT.md) · [Sample EV report](docs/examples/0.pdf) · [Sample quick-commerce report](docs/examples/2.pdf)
+
+The public demo runs in the browser with four saved research examples across two industries. It needs no account, API key or database. Bookmarks and archive changes reset on refresh.
 
 ![MarketMind overview with an Indian EV market comparison](dashboard.png)
 
-## Try a one-minute walkthrough
+## Try it in one minute
 
-1. Open the EV comparison. Change the chart from market share to units and select a company to see its source.
-2. Notice the **Limited** status. The saved table covers 88% of the market, but the original workflow accepted no findings. A later review of the table did not change that outcome.
-3. Open **View report** to download the PDF or inspect **Evidence**. Search History for Blinkit to see a different reporting period.
-4. Bookmark a run, archive it and restore it. Changes to example records reset on refresh.
+1. Open the Indian EV comparison. Switch from market share to units and select Tata Motors.
+2. Choose **Inspect sources**. Compare the 40% table entry with the 39.6% excerpt. Could rounding explain the difference?
+3. Open **Workflow**. The original run accepted no findings. A separate review produced the table, so the saved status remains **Limited**.
+4. Choose **View report** to download the brief. Search History for Blinkit to explore a different reporting period.
+
+## Public demo and private application
+
+| | GitHub Pages demo | Private research application |
+|---|---|---|
+| Data | Saved EV and quick-commerce examples | Web research with source references |
+| Analysis | Displays the recorded outcome | Python checks figures before Gemini interprets eligible statements |
+| Review | Inspect source notes and periods | Flag conflicts, missing measures and unsupported commentary |
+| Storage | Temporary browser state | FastAPI and PostgreSQL session history |
+| Output | Prebuilt HTML and PDF examples | Reports generated from saved sessions |
+
+**Why show missing figures?** In one private FY2026 test, all three companies had a finding, but only eight of fifteen requested values appeared. Two of those eight still needed review. [See how the workflow handled the gaps](PROJECT.md#what-happened-in-one-fy2026-test).
+
+The public code uses React, TypeScript, TanStack Query and Vite. The private workflow uses Google ADK, Tavily, Python and Gemini. The backend, credentials and private session history stay outside this repository.
 
 ## Run the demo
 
@@ -42,12 +58,6 @@ npm run preview
 ```
 
 Edit the examples in `src/examples.json` and their matching PDF and HTML files in `public/examples/`. Rebuild after changes.
-
-## How the full application works
-
-The private application uses Google ADK to coordinate search, analysis and verification. Tavily retrieves excerpts, Gemini proposes findings and conditional implications, and Python checks reporting periods, entity scope, units and citations. FastAPI and PostgreSQL serve saved sessions. Unresolved conflicts remain visible for human review.
-
-This repository contains the frontend showcase and saved examples. It excludes the live research backend, credentials, database and private session history. The demo does not run inference. Static examples illustrate historical research and should not be treated as current market data.
 
 ## Validation
 
