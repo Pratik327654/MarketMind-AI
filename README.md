@@ -17,6 +17,16 @@ The public demo runs in the browser with four saved research examples across two
 3. Open **Workflow**. The original run accepted no findings. A separate review produced the table, so the saved status remains **Limited**.
 4. Choose **View report** to download the brief. Search History for Blinkit to explore a different reporting period.
 
+## Graph-based AI workflow
+
+The private application uses **Google Agent Development Kit (ADK)** to connect five workflow nodes. **Verify** decides where the run goes next. It can request more research, return to analysis when enabled, or finish with the evidence available.
+
+[![MarketMind AI workflow showing the five ADK nodes, verification loops, session storage and the separate GitHub Pages demo](MarketMind-Architecture.svg)](MarketMind-Architecture.svg)
+
+For supported annual comparisons, Python selects the facts before Gemini receives up to three eligible statements in one call. This path skips the reanalysis loop. If a conflict affects a statement, the report can flag it for human review and withhold it from the model.
+
+**Google ADK Web UI** was used during development to inspect agent runs and saved sessions. Analysts use the **React dashboard** to explore evidence and download reports. The public demo replays saved examples independently of the private workflow.
+
 ## Public demo and private application
 
 | | GitHub Pages demo | Private research application |
