@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="936" viewBox="0 0 1280 936" role="img" aria-labelledby="title desc">
+<title id="title">MarketMind AI architecture and Google ADK workflow</title>
+<desc id="desc">The private React dashboard connects through FastAPI to the Google ADK workflow. Begin leads to research, analysis and verification. Checks route back to research, optionally to analysis, or to finish. Sessions are saved in PostgreSQL and available for human review. The public GitHub Pages demo uses saved examples.</desc>
+<defs>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#006D62"/></marker>
+<marker id="loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#91480F"/></marker>
+<marker id="alt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#33579A"/></marker>
+</defs><g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="936" rx="0" fill="#F3F8F8" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="112" rx="0" fill="#102F39" stroke="none" stroke-width="2"/>
+<text x="40" y="44" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">MarketMind AI</text>
+<text x="40" y="82" font-size="23" font-weight="400" fill="#B3E4DE" text-anchor="start">How a research question becomes a report</text>
+<text x="1238" y="44" font-size="19" font-weight="700" fill="#93E5CF" text-anchor="end">PRATIK NICHAL</text>
+<text x="1238" y="82" font-size="20" font-weight="400" fill="#FFFFFF" text-anchor="end">Google ADK workflow</text>
+<text x="40" y="149" font-size="17" font-weight="700" fill="#006D62" text-anchor="start">PRIVATE APPLICATION</text>
+<text x="1240" y="149" font-size="18" font-weight="400" fill="#365668" text-anchor="end">Development and session inspection  ·  Google ADK Web UI</text>
+<rect x="40" y="172" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<text x="59" y="214" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">React dashboard</text>
+<text x="59" y="248" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Ask a market question</text>
+<text x="59" y="273" font-size="19" font-weight="400" fill="#365668" text-anchor="start">and select a period.</text>
+<rect x="470" y="172" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<text x="489" y="214" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">FastAPI</text>
+<text x="489" y="248" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Receive the request and</text>
+<text x="489" y="273" font-size="19" font-weight="400" fill="#365668" text-anchor="start">start a research session.</text>
+<rect x="900" y="172" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<rect x="918" y="190" width="39" height="32" rx="6" fill="#006D62" stroke="none" stroke-width="2"/>
+<text x="937" y="213" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">01</text>
+<text x="970" y="214" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">Begin</text>
+<text x="919" y="248" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Identify the companies,</text>
+<text x="919" y="273" font-size="19" font-weight="400" fill="#365668" text-anchor="start">period and measures.</text>
+<path d="M380 232 H466" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M810 232 H896" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M1070 292 V373" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<rect x="900" y="377" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<rect x="918" y="395" width="39" height="32" rx="6" fill="#006D62" stroke="none" stroke-width="2"/>
+<text x="937" y="418" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+<text x="970" y="419" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">Research</text>
+<text x="919" y="453" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Tavily retrieves excerpts</text>
+<text x="919" y="478" font-size="19" font-weight="400" fill="#365668" text-anchor="start">and source references.</text>
+<rect x="470" y="377" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<rect x="488" y="395" width="39" height="32" rx="6" fill="#006D62" stroke="none" stroke-width="2"/>
+<text x="507" y="418" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+<text x="540" y="419" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">Analyze</text>
+<text x="489" y="453" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Python selects facts. Gemini</text>
+<text x="489" y="478" font-size="19" font-weight="400" fill="#365668" text-anchor="start">can interpret eligible ones.</text>
+<rect x="40" y="377" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<rect x="58" y="395" width="39" height="32" rx="6" fill="#006D62" stroke="none" stroke-width="2"/>
+<text x="77" y="418" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">04</text>
+<text x="110" y="419" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">Verify</text>
+<text x="59" y="453" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Check citations, scope and</text>
+<text x="59" y="478" font-size="19" font-weight="400" fill="#365668" text-anchor="start">conflicts. Choose a route.</text>
+<path d="M900 437 H814" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M470 437 H384" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M160 377 V334 H947 V373" stroke="#91480F" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#loop)"/>
+<rect x="332" y="315" width="426" height="36" rx="0" fill="#F3F8F8" stroke="none" stroke-width="2"/>
+<text x="545" y="341" font-size="20" font-weight="700" fill="#91480F" text-anchor="middle">Research again if a round remains</text>
+<path d="M320 497 V535 H640 V501" stroke="#33579A" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#alt)" stroke-dasharray="8 7"/>
+<rect x="353" y="518" width="253" height="34" rx="0" fill="#F3F8F8" stroke="none" stroke-width="2"/>
+<text x="480" y="542" font-size="19" font-weight="700" fill="#33579A" text-anchor="middle">Reanalyze if enabled</text>
+<path d="M150 497 V578" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="165" y="554" font-size="18" font-weight="700" fill="#006D62" text-anchor="start">Finish</text>
+<rect x="40" y="582" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<rect x="58" y="600" width="39" height="32" rx="6" fill="#006D62" stroke="none" stroke-width="2"/>
+<text x="77" y="623" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">05</text>
+<text x="110" y="624" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">Finish</text>
+<text x="59" y="658" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Save the outcome, missing</text>
+<text x="59" y="683" font-size="19" font-weight="400" fill="#365668" text-anchor="start">measures and review notes.</text>
+<rect x="470" y="582" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<text x="489" y="624" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">PostgreSQL</text>
+<text x="489" y="658" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Keep session history and</text>
+<text x="489" y="683" font-size="19" font-weight="400" fill="#365668" text-anchor="start">the workflow record.</text>
+<rect x="900" y="582" width="340" height="120" rx="13" fill="#FFFFFF" stroke="#B5CFCD" stroke-width="2"/>
+<text x="919" y="624" font-size="24" font-weight="700" fill="#102F39" text-anchor="start">Human review</text>
+<text x="919" y="658" font-size="19" font-weight="400" fill="#365668" text-anchor="start">Inspect sources and export</text>
+<text x="919" y="683" font-size="19" font-weight="400" fill="#365668" text-anchor="start">the HTML or PDF report.</text>
+<path d="M380 642 H466" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<path d="M810 642 H896" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="40" y="744" font-size="18" font-weight="700" fill="#102F39" text-anchor="start">Stop route</text>
+<text x="164" y="744" font-size="18" font-weight="400" fill="#365668" text-anchor="start">Research and analysis can also go directly to Finish if the workflow is interrupted.</text>
+<rect x="40" y="776" width="1200" height="124" rx="13" fill="#DBEFEB" stroke="none" stroke-width="2"/>
+<text x="62" y="809" font-size="17" font-weight="700" fill="#006D62" text-anchor="start">PUBLIC DEMO  /  GITHUB PAGES</text>
+<text x="62" y="849" font-size="23" font-weight="700" fill="#102F39" text-anchor="start">Four saved examples</text>
+<text x="62" y="877" font-size="18" font-weight="400" fill="#365668" text-anchor="start">EVs and quick commerce</text>
+<path d="M374 843 H460" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="490" y="849" font-size="23" font-weight="700" fill="#102F39" text-anchor="start">React dashboard</text>
+<text x="490" y="877" font-size="18" font-weight="400" fill="#365668" text-anchor="start">Explore recorded evidence</text>
+<path d="M804 843 H888" stroke="#006D62" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#flow)"/>
+<text x="916" y="849" font-size="23" font-weight="700" fill="#102F39" text-anchor="start">Prebuilt reports</text>
+<text x="916" y="877" font-size="18" font-weight="400" fill="#365668" text-anchor="start">No live model calls</text>
+</g></svg>
